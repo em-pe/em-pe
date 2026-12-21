@@ -22,4 +22,4 @@ Most of my work has been in regulated industries (banking, insurance and fintech
 
 ## Elsewhere
 
-[a3ther.dev](https://a3ther.dev) · [LinkedIn](https://www.linkedin.co
+[a3ther.dev](https://a3ther.dev) · [LinkedIn](https://www.linkedin.com/in/em-pe/)
