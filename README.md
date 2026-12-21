@@ -4,9 +4,8 @@
 **em-pe/em-pe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 -->
-# Mateusz Pytel
 
-Data & AI Architect in Kraków. I build secure data, ML and agentic platforms on Google Cloud, from first pipeline to production.
+I'm Mateusz, Data & AI Architect in Kraków. I build secure data, ML and agentic platforms on Google Cloud, from first pipeline to production.
 
 Most of my work has been in regulated industries (banking, insurance and fintech), where compliance, PII controls and auditability shape the design.
 
